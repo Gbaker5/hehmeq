@@ -2049,3 +2049,108 @@ body.lightbox-open {
         font-size: 16px;
     }
 }
+
+
+/* =========================================
+   THANK YOU PAGE
+========================================= */
+
+body.thank-you-page {
+    min-height: 100vh;
+    margin: 0;
+    padding: 24px;
+
+    display: grid;
+    place-items: center;
+
+    background: var(--soft);
+    color: var(--black);
+}
+
+.thank-you-page main {
+    width: min(100%, 620px);
+    padding: clamp(32px, 7vw, 64px);
+
+    text-align: center;
+
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+
+    box-shadow: var(--shadow);
+}
+
+.thank-you-page .check {
+    width: 76px;
+    height: 76px;
+
+    margin: 0 auto 26px;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 50%;
+    background: rgba(227, 34, 0, .10);
+    color: var(--red);
+
+    font-size: 38px;
+    font-weight: 700;
+}
+
+.thank-you-page h1 {
+    margin: 0 0 16px;
+    font-size: clamp(2rem, 6vw, 2.8rem);
+    line-height: 1.12;
+}
+
+.thank-you-page p {
+    max-width: 440px;
+    margin: 0 auto 14px;
+
+    color: var(--gray);
+    font-size: 17px;
+    line-height: 1.65;
+}
+
+.thank-you-page .button {
+    display: inline-block;
+
+    margin-top: 18px;
+    padding: 14px 24px;
+
+    border-radius: 8px;
+    background: var(--red);
+    color: var(--white);
+
+    font-size: 16px;
+    font-weight: 700;
+
+    text-decoration: none;
+    transition: .2s ease;
+}
+
+.thank-you-page .button:hover {
+    background: var(--red-dark);
+    transform: translateY(-2px);
+}
+
+.thank-you-page .brand {
+    margin-top: 34px;
+
+    color: var(--black);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+}
+
+/* Mobile */
+@media (max-width: 560px) {
+    body.thank-you-page {
+        padding: 18px;
+    }
+
+    .thank-you-page main {
+        padding: 35px 24px;
+    }
+}
