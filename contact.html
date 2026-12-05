@@ -42,10 +42,10 @@
     <div class="contact-options">
       <a class="contact-option" href="tel:+12146413522"><div class="icon">☎</div><div><strong>Call</strong><span>(214) 641-3522</span></div></a>
       <a class="contact-option" href="sms:+12146413522"><div class="icon">✉</div><div><strong>Text</strong><span>Send photos and job details by text</span></div></a>
-      <a class="contact-option" href="mailto:hehmeq230@gmail.com"><div class="icon">@</div><div><strong>Email</strong><span>hehmeq230@gmail.com</span></div></a>
+      <!--<a class="contact-option" href="mailto:hehmeq230@gmail.com"><div class="icon">@</div><div><strong>Email</strong><span>hehmeq230@gmail.com</span></div></a>-->
     </div>
   </div>
-  <form class="form" id="contactForm">
+  <!--<form class="form" id="contactForm">
     <h3>Request a quote</h3>
     <p style="color:#6b6b6b">Tell us what you want mounted and where.</p>
     <div class="field"><label for="name">Name</label><input id="name" name="name" required></div>
@@ -54,7 +54,76 @@
     <div class="field"><label for="message">Job details</label><textarea id="message" name="message" placeholder="Tell us about the item, wall and location."></textarea></div>
     <button class="btn btn-dark" type="submit">Send Request</button>
     <p id="formStatus" class="notice" hidden style="margin-top:16px"></p>
-  </form>
+  </form>-->
+
+
+<form
+    class="form"
+    name="quote-requests"
+    method="POST"
+    data-netlify="true"
+    netlify-honeypot="bot-field"
+    action="/thank-you.html"
+>
+    <input type="hidden" name="form-name" value="quote-requests">
+
+    <!-- Spam protection -->
+    <div hidden>
+        <label>
+            Don't fill this out:
+            <input name="bot-field">
+        </label>
+    </div>
+
+    <h3>Request a quote</h3>
+    <p style="color:#6b6b6b">
+        Tell us what you want mounted and where.
+    </p>
+
+    <div class="field">
+        <label for="name">Name</label>
+        <input
+            id="name"
+            name="name"
+            type="text"
+            required
+        >
+    </div>
+
+    <div class="field">
+        <label for="phone">Phone</label>
+        <input
+            id="phone"
+            name="phone"
+            type="tel"
+            required
+        >
+    </div>
+
+    <div class="field">
+        <label for="service">What needs mounting?</label>
+        <input
+            id="service"
+            name="service"
+            type="text"
+            placeholder="TV, mirrors, pictures, etc."
+        >
+    </div>
+
+    <div class="field">
+        <label for="message">Job details</label>
+        <textarea
+            id="message"
+            name="message"
+            placeholder="Tell us about the item, wall and location."
+        ></textarea>
+    </div>
+
+    <button class="btn btn-dark" type="submit">
+        Send Request
+    </button>
+</form>
+
 </div></section>
 </main>
 
@@ -76,7 +145,7 @@
         <h3>Contact</h3>
         <p><a href="tel:+12146413522">(214) 641-3522</a></p>
         <p><a href="sms:+12146413522">Text us</a></p>
-        <p><a href="mailto:hehmeq230@gmail.com">Email us</a></p>
+        <p><a href="contact.html">Email us</a></p>
       </div>
     </div>
     <div class="footer-bottom">© 2026 Hang 'Em Hi Move 'Em Quick. All rights reserved.</div>
