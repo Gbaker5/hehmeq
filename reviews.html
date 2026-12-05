@@ -158,7 +158,7 @@
 
 
                
-<form class="review-form" id="review-form">
+<!--<form class="review-form" id="review-form">
 
   <input
     type="text"
@@ -202,7 +202,73 @@
 
   <button type="submit">Submit Review</button>
 
+</form>-->
+
+
+<form 
+    name="customer-reviews"
+    method="POST"
+    data-netlify="true"
+    netlify-honeypot="bot-field"
+    action="/thank-you"
+>
+    <!-- Netlify identification -->
+    <input type="hidden" name="form-name" value="customer-reviews">
+
+    <!-- Spam protection -->
+    <div hidden>
+        <label>
+            Don't fill this out:
+            <input name="bot-field">
+        </label>
+    </div>
+
+    <!-- Customer email -->
+    <input 
+        type="email"
+        name="email"
+        placeholder="Your email address"
+        required
+    >
+
+    <!-- Customer review -->
+    <textarea
+        name="review"
+        placeholder="Write your review..."
+        required
+    ></textarea>
+
+    <!-- Star rating -->
+    <div>
+        <label>
+            <input type="radio" name="rating" value="5" required>
+            5 Stars
+        </label>
+
+        <label>
+            <input type="radio" name="rating" value="4">
+            4 Stars
+        </label>
+
+        <label>
+            <input type="radio" name="rating" value="3">
+            3 Stars
+        </label>
+
+        <label>
+            <input type="radio" name="rating" value="2">
+            2 Stars
+        </label>
+
+        <label>
+            <input type="radio" name="rating" value="1">
+            1 Star
+        </label>
+    </div>
+
+    <button type="submit">Submit Review</button>
 </form>
+
 
 <script src="js/mail.js" defer></script>
 
